@@ -9,36 +9,24 @@
      "kind": "hw",
      "n": "Pricing Strategy",
      "tr": "",
-     "detail": "From the Week 14 post. Mastery grade",
+     "detail": "Mastery grade",
      "due": "2026-12-03",
      "dueTime": "23:59",
      "dueNote": "",
      "url": "/assignment/8658920195",
-     "src": ""
-    },
-    {
-     "id": "sgy-8568958286",
-     "kind": "hw",
-     "n": "Business Canvas Project",
-     "tr": "",
-     "detail": "Long project across Units 1-4",
-     "due": "",
-     "dueTime": "",
-     "dueNote": "no due date yet",
-     "url": "/course/8468551348/materials/gp/8568958286",
-     "src": ""
+     "src": "schoology"
     },
     {
      "id": "cj-bus-u2-test",
      "kind": "tests",
      "n": "U 2 Test",
      "tr": "",
-     "detail": "Week 14 post says due 12/2",
+     "detail": "",
      "due": "2026-12-02",
      "dueTime": "",
      "dueNote": "",
      "url": "/course/8468551348/updates",
-     "src": ""
+     "src": "schoology"
     }
    ],
    "posts": [
@@ -49,7 +37,7 @@
      "text": "Week 14 November 23rd CJ Monday: U 2 Test due 12/2 Tuesday: Pricing Strategy due 12/3 Wednesday: Thanksgiving Break Thursday: Thanksgiving Break Friday : Thanksgiving Break"
     }
    ],
-   "updatedAt": "2026-11-29T22:02:21-05:00",
+   "updatedAt": "2026-11-30T22:03:59-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -69,18 +57,54 @@
      "dueTime": "",
      "dueNote": "",
      "url": "/course/8468551357/materials/gp/8627227471",
-     "src": ""
+     "src": "guide"
+    },
+    {
+     "id": "calc-4h",
+     "kind": "hw",
+     "n": "HW 4.H L'Hospital's Rule",
+     "tr": "",
+     "detail": "Section 5.6 (p.369) #2,7,17,21,23,29,33,35,65,79-80,97",
+     "due": "2026-12-04",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551357/materials/gp/8627227471",
+     "src": "guide"
+    },
+    {
+     "id": "calc-acc-4gh-1208",
+     "kind": "tests",
+     "n": "Acc 4.4 (Topics 4.G-H)",
+     "tr": "",
+     "detail": "",
+     "due": "2026-12-08",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551357/updates",
+     "src": "guide"
+    },
+    {
+     "id": "calc-quiz-4eh-1211",
+     "kind": "tests",
+     "n": "Quiz 4.E-H",
+     "tr": "",
+     "detail": "",
+     "due": "2026-12-11",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551357/updates",
+     "src": "guide"
     }
    ],
    "posts": [
     {
-     "id": "8661027739",
-     "at": "2026-11-23T10:08:00-05:00",
+     "id": "8665948214",
+     "at": "2026-11-30T18:11:00-05:00",
      "by": "Daniel Reich",
-     "text": "CJs for Week 14 (11/23-24) Upcoming Assessments: Quiz 4.A-D Monday 11/23, Acc 4.E-F Tuesday 11/24. Monday, 11/23 Quiz 4.A-D. Tuesday, 11/24 Acc 4.E-F, Topic 4.G [Optimization], HW 4.G due Wednesday after break. HAPPY THANKSGIVING!!!"
+     "text": "CJs for Week 15 (12/1-4) Upcoming Assessments: Acc 4.G-H Tuesday 12/8, Quiz 4.E-H Friday 12/11. Tuesday 12/1: 4.G Optimization, HW 4.G due Wednesday. Wednesday 12/2: 4.H L'Hospital's Rule, HW 4.H due Friday. Thursday 12/3: 4.H L'Hospital's Rule, HW 4.H due Friday. Friday 12/4: Review of Unit 4-5"
     }
    ],
-   "updatedAt": "2026-11-29T22:02:21-05:00",
+   "updatedAt": "2026-11-30T22:03:59-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -91,6 +115,18 @@
    "teacher": "Jared Kyaw",
    "items": [
     {
+     "id": "cj-hug-exam-1202",
+     "kind": "tests",
+     "n": "Unit 4 Exam",
+     "tr": "",
+     "detail": "",
+     "due": "2026-12-02",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551531/updates",
+     "src": "schoology"
+    },
+    {
      "id": "sgy-8638463161",
      "kind": "hw",
      "n": "Exit Coordinate #17",
@@ -100,7 +136,7 @@
      "dueTime": "",
      "dueNote": "no due date yet",
      "url": "/course/8468551521/assessments/8638463161",
-     "src": ""
+     "src": "schoology"
     },
     {
      "id": "sgy-8654865068",
@@ -112,7 +148,7 @@
      "dueTime": "",
      "dueNote": "no due date yet",
      "url": "/course/8468551531/assessments/8654865068",
-     "src": ""
+     "src": "schoology"
     },
     {
      "id": "sgy-8657985645",
@@ -124,19 +160,7 @@
      "dueTime": "",
      "dueNote": "no due date yet",
      "url": "/course/8468551521/assessments/8657985645",
-     "src": ""
-    },
-    {
-     "id": "cj-hug-exam-1202",
-     "kind": "tests",
-     "n": "Unit 4 Exam",
-     "tr": "",
-     "detail": "From the weekly post",
-     "due": "2026-12-02",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551531/updates",
-     "src": ""
+     "src": "schoology"
     }
    ],
    "posts": [
@@ -147,7 +171,7 @@
      "text": "Monday: 11.23 Classwork: Unit 4- Reading Guide Work Day Homework: AMSCO Chapter 8 - Reading Guide Due: 11.24 Exam: 12.02.2026 Tuesday: 11.24 Classwork: Unit 4 - Mid-Unit Review Day Homework: AMSCO Chapter 8 - Reading Guide Due: 11.24 Exam: 12.02.2026 Thanksgiving Break! See You Back on Tuesday 12.02"
     }
    ],
-   "updatedAt": "2026-11-29T22:02:21-05:00",
+   "updatedAt": "2026-11-30T22:03:59-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -167,7 +191,7 @@
      "dueTime": "",
      "dueNote": "",
      "url": "/course/8468551473/updates",
-     "src": ""
+     "src": "schoology"
     },
     {
      "id": "cj-lit-frq-1204",
@@ -179,7 +203,7 @@
      "dueTime": "",
      "dueNote": "",
      "url": "/course/8468551473/updates",
-     "src": ""
+     "src": "schoology"
     }
    ],
    "posts": [
@@ -190,7 +214,7 @@
      "text": "Week 15 CJ (11/23 - 11/24) Monday Finish Major Data Sheet HW: Blog due 12/2, Comments due 12/4 Tuesday Blog Post / Chess+ Checkers Activity HW: Blog due 12/2, Comments due 12/4"
     }
    ],
-   "updatedAt": "2026-11-29T22:02:21-05:00",
+   "updatedAt": "2026-11-30T22:03:59-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -210,18 +234,72 @@
      "dueTime": "",
      "dueNote": "",
      "url": "/course/8468551619/materials/gp/8626973092",
-     "src": ""
+     "src": "schoology"
+    },
+    {
+     "id": "cj-apush-jackson-lab",
+     "kind": "hw",
+     "n": "Jackson Evidence Lab",
+     "tr": "",
+     "detail": "Assigned Tue 12/1",
+     "due": "2026-12-03",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551619/updates",
+     "src": "schoology"
+    },
+    {
+     "id": "cj-apush-mcq-1203",
+     "kind": "hw",
+     "n": "MCQ Practice on AP Classroom",
+     "tr": "",
+     "detail": "Assigned Wed 12/2",
+     "due": "2026-12-03",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551619/updates",
+     "src": "schoology"
+    },
+    {
+     "id": "cj-apush-reform",
+     "kind": "hw",
+     "n": "Antebellum Reform Evidence Lab and Lesson Wrap Up",
+     "tr": "",
+     "detail": "Assigned Fri 12/4",
+     "due": "2026-12-07",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551619/updates",
+     "src": "schoology"
+    },
+    {
+     "id": "cj-apush-cfu-1209",
+     "kind": "tests",
+     "n": "CFU",
+     "tr": "",
+     "detail": "",
+     "due": "2026-12-09",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551619/updates",
+     "src": "schoology"
     }
    ],
    "posts": [
     {
+     "id": "8665725532",
+     "at": "2026-11-30T15:24:00-05:00",
+     "by": "Taylor Browne",
+     "text": "Week 15: 12/1-12/4. Monday: Thanksgiving Break, No School! Tuesday: Jackson and Federal Power Pt. 1. HW: Complete Jackson Evidence Lab: Due Thursday. Upcoming: CFU 12/9. Wednesday: Jackson and Federal Power Pt. 2. HW: Complete MCQ Practice on AP Classroom: Due tomorrow. Upcoming: CFU 12/9. Thursday: Second Great Awakening. HW: Complete today's class notes. Upcoming: CFU 12/9. Friday: Antebellum Reform Movements. HW: Complete Class Notes, Evidence Lab and Lesson Wrap Up: Due Monday. Upcoming: CFU 12/9"
+    },
+    {
      "id": "8661176213",
      "at": "2026-11-23T11:42:00-05:00",
      "by": "Taylor Browne",
-     "text": "Week 14: 11/23 – 11/27. Mon: Mid-Unit 4 CFU. HW: Continue working on Unit 4 Reading Guide Packet. Upcoming: Reading Guide Packet; Due 12/1. Tue: Student Choice Day. HW: Continue working on Unit 4 Reading Guide Packet. Upcoming: Reading Guide Packet; Due 12/1. Thanksgiving Break – No School!"
+     "text": "Week 14: 11/23 - 11/27. Mid-Unit 4 CFU. HW: Continue working on Unit 4 Reading Guide Packet. Upcoming: Reading Guide Packet; Due 12/1. Student Choice Day. HW: Continue working on Unit 4 Reading Guide Packet. Upcoming: Reading Guide Packet; Due 12/1"
     }
    ],
-   "updatedAt": "2026-11-29T22:02:21-05:00",
+   "updatedAt": "2026-11-30T22:03:59-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -236,12 +314,12 @@
      "kind": "hw",
      "n": "Extra Credurkey",
      "tr": "",
-     "detail": "Extra credit. Plan to cook a turkey with physics, edit the doc and upload",
+     "detail": "Extra credit",
      "due": "2026-12-01",
      "dueTime": "23:59",
      "dueNote": "",
      "url": "/assignment/8660805042",
-     "src": ""
+     "src": "schoology"
     }
    ],
    "posts": [
@@ -252,7 +330,7 @@
      "text": "CJ Week 14: 23 24 25 26 27 Extra Credurkey Due 12/1 Extra Credurkey Due 12/1 Thanksgiving Break Thanksgiving Break Thanksgiving Break"
     }
    ],
-   "updatedAt": "2026-11-29T22:02:21-05:00",
+   "updatedAt": "2026-11-30T22:03:59-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -267,12 +345,24 @@
      "kind": "hw",
      "n": "Grammar 1",
      "tr": "",
-     "detail": "Info packet p.44 A. Practice packet p.29-30 B and C",
+     "detail": "Info packet p.44 A. Practice packet p.29 A-C",
      "due": "2026-12-02",
      "dueTime": "",
      "dueNote": "",
      "url": "/course/8468551895/updates",
-     "src": ""
+     "src": "schoology"
+    },
+    {
+     "id": "cj-man-quiz-sheet",
+     "kind": "hw",
+     "n": "Word quiz sheet",
+     "tr": "",
+     "detail": "Paper only",
+     "due": "2026-12-02",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551895/updates",
+     "src": "schoology"
     },
     {
      "id": "sgy-8656682942",
@@ -284,22 +374,28 @@
      "dueTime": "",
      "dueNote": "no due date yet",
      "url": "/course/8468551895/materials/link/view/8656682942",
-     "src": ""
+     "src": "schoology"
     },
     {
      "id": "cj-man-l12-quiz1",
      "kind": "tests",
      "n": "L12 word quiz 1",
      "tr": "",
-     "detail": "From the Week 14 post",
-     "due": "2026-12-03",
+     "detail": "",
+     "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
      "url": "/course/8468551895/updates",
-     "src": ""
+     "src": "schoology"
     }
    ],
    "posts": [
+    {
+     "id": "8666055893",
+     "at": "2026-11-30T21:32:00-05:00",
+     "by": "Yalan Li",
+     "text": "M11 Weekly CJ --W 15 Mon- No School Tues.- L12 Info packet page 44 A & Practice packet page 29 ABC due Wed. Wed- Fri. -word quiz sheet due Wed. Word quiz Fri."
+    },
     {
      "id": "8660116146",
      "at": "2026-11-20T15:38:00-05:00",
@@ -307,13 +403,13 @@
      "text": "M11 Weekly CJ --W 14 Mon- Tues. L12 word sheet due Tues. word quiz 1 on 12/3 Complete the grammar 1 on info packet p44 A & practice packet page29-30 B&C due 12/2. Wed.-- Next Monday--- No school 感恩节快乐！"
     }
    ],
-   "updatedAt": "2026-11-29T22:02:21-05:00",
+   "updatedAt": "2026-11-30T22:03:59-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
    "sections": []
   }
  },
- "updated": "2026-11-30T19:08:00-05:00",
+ "updated": "2026-11-30T22:03:59-05:00",
  "owner": "aquarius4310"
 }
