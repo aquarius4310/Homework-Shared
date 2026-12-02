@@ -261,18 +261,6 @@
    "teacher": "Taylor Browne",
    "items": [
     {
-     "id": "cj-apush-rg-p14",
-     "kind": "hw",
-     "n": "Reading Guide Packet",
-     "tr": "",
-     "detail": "Unit 4 Reading Guide",
-     "due": "2026-12-01",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551619/materials/gp/8626973092",
-     "src": "schoology"
-    },
-    {
      "id": "sgy-8666115443",
      "kind": "hw",
      "n": "Evidence Lab #5: Jackson and Indian Removal Act",
@@ -338,20 +326,7 @@
   "honors-physics--kevin-gilbert": {
    "title": "Honors Physics",
    "teacher": "Kevin Gilbert",
-   "items": [
-    {
-     "id": "sgy-8660805042",
-     "kind": "hw",
-     "n": "Extra Credurkey",
-     "tr": "",
-     "detail": "Extra credit",
-     "due": "2026-12-01",
-     "dueTime": "23:59",
-     "dueNote": "",
-     "url": "/assignment/8660805042",
-     "src": "schoology"
-    }
-   ],
+   "items": [],
    "posts": [
     {
      "id": "phys-w15",
@@ -422,6 +397,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-01T22:05:17-05:00",
+ "updated": "2026-12-02T04:06:57-05:00",
  "owner": "aquarius4310"
 }
