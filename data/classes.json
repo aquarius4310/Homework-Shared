@@ -5,18 +5,6 @@
    "teacher": "Fatima Mrabet",
    "items": [
     {
-     "id": "cj-bus-31-practice",
-     "kind": "hw",
-     "n": "Lesson 3.1 Practice 3 and Mini Study Case",
-     "tr": "",
-     "detail": "From the Week 15 post",
-     "due": "2026-12-02",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551348/updates",
-     "src": ""
-    },
-    {
      "id": "cj-bus-32-practice",
      "kind": "hw",
      "n": "Lesson 3.2 Practice",
@@ -63,18 +51,6 @@
      "dueNote": "",
      "url": "/assignment/8669330986",
      "src": ""
-    },
-    {
-     "id": "cj-bus-u2-test",
-     "kind": "tests",
-     "n": "U 2 Test",
-     "tr": "",
-     "detail": "Week 14 post says due 12/2",
-     "due": "2026-12-02",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551348/updates",
-     "src": ""
     }
    ],
    "posts": [
@@ -101,18 +77,6 @@
    "title": "AP Calculus AB",
    "teacher": "Daniel Reich",
    "items": [
-    {
-     "id": "calc-4g",
-     "kind": "hw",
-     "n": "HW 4.G Optimization",
-     "tr": "",
-     "detail": "Section 3.7 (p.224) #7,11,15,19,21,23,27,41,50",
-     "due": "2026-12-02",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551357/materials/gp/8627227471",
-     "src": ""
-    },
     {
      "id": "calc-4h",
      "kind": "hw",
@@ -217,18 +181,6 @@
      "src": ""
     },
     {
-     "id": "cj-hug-exam-1202",
-     "kind": "tests",
-     "n": "Mid-Unit 4 Exam",
-     "tr": "",
-     "detail": "From the weekly post",
-     "due": "2026-12-02",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551531/updates",
-     "src": ""
-    },
-    {
      "id": "cj-hug-eou-exam-1211",
      "kind": "tests",
      "n": "End of Unit 4 Exam",
@@ -259,18 +211,6 @@
    "title": "AP English Literature & Composition",
    "teacher": "Celleste Stafford",
    "items": [
-    {
-     "id": "cj-lit-blog2",
-     "kind": "hw",
-     "n": "Individual Post Blog #2",
-     "tr": "",
-     "detail": "Blog due 12/2, comments due Fri 12/4",
-     "due": "2026-12-02",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551473/updates",
-     "src": ""
-    },
     {
      "id": "cj-lit-blog2-comments",
      "kind": "hw",
@@ -400,30 +340,6 @@
    "teacher": "Yalan Li",
    "items": [
     {
-     "id": "cj-man-grammar1",
-     "kind": "hw",
-     "n": "Grammar 1",
-     "tr": "",
-     "detail": "Info packet p.44 A. Practice packet p.29 A-C",
-     "due": "2026-12-02",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551895/updates",
-     "src": ""
-    },
-    {
-     "id": "cj-man-quiz-sheet",
-     "kind": "hw",
-     "n": "Word quiz sheet",
-     "tr": "",
-     "detail": "Paper only",
-     "due": "2026-12-02",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551895/updates",
-     "src": ""
-    },
-    {
      "id": "sgy-8656682942",
      "kind": "hw",
      "n": "Blooket L12-1 vocab assignment",
@@ -463,6 +379,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-02T22:05:28-05:00",
+ "updated": "2026-12-03T08:33:02-05:00",
  "owner": "aquarius4310"
 }
