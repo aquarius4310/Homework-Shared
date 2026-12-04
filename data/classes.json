@@ -5,30 +5,6 @@
    "teacher": "Fatima Mrabet",
    "items": [
     {
-     "id": "cj-bus-32-practice",
-     "kind": "hw",
-     "n": "Lesson 3.2 Practice",
-     "tr": "",
-     "detail": "From the Week 15 post",
-     "due": "2026-12-03",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
-    {
-     "id": "sgy-8658920195",
-     "kind": "hw",
-     "n": "Pricing Strategy",
-     "tr": "",
-     "detail": "Mastery grade",
-     "due": "2026-12-03",
-     "dueTime": "23:59",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
-    {
      "id": "cj-bus-33-practice",
      "kind": "hw",
      "n": "Lesson 3.3 Practice",
@@ -249,30 +225,6 @@
    "teacher": "Taylor Browne",
    "items": [
     {
-     "id": "sgy-8666115443",
-     "kind": "hw",
-     "n": "Evidence Lab #5: Jackson and Indian Removal Act",
-     "tr": "",
-     "detail": "Jackson and Federal Power Pt. 1",
-     "due": "2026-12-03",
-     "dueTime": "07:30",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
-    {
-     "id": "cj-apush-mcq-1203",
-     "kind": "hw",
-     "n": "MCQ Practice on AP Classroom",
-     "tr": "",
-     "detail": "Jackson and Federal Power Pt. 2",
-     "due": "2026-12-03",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
-    {
      "id": "cj-apush-reform",
      "kind": "hw",
      "n": "Antebellum Reform Evidence Lab and Lesson Wrap Up",
@@ -398,6 +350,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-03T22:03:55-05:00",
+ "updated": "2026-12-04T14:46:09-05:00",
  "owner": "aquarius4310"
 }
