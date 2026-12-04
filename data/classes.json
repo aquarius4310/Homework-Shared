@@ -13,7 +13,7 @@
      "due": "2026-12-03",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551348/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -25,7 +25,7 @@
      "due": "2026-12-03",
      "dueTime": "23:59",
      "dueNote": "",
-     "url": "/assignment/8658920195",
+     "url": "",
      "src": ""
     },
     {
@@ -37,7 +37,7 @@
      "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551348/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -49,25 +49,19 @@
      "due": "2026-12-07",
      "dueTime": "23:59",
      "dueNote": "",
-     "url": "/assignment/8669330986",
+     "url": "",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "bus-w15-1201",
+     "id": "8666545682",
      "at": "2026-12-01T08:59:00-05:00",
      "by": "Fatima Mrabet",
-     "text": "Week 15 December 1st CJ\nMonday: No School\nTuesday: Lesson 3.1 Practice 3 and Mini Study Case due 12/2\nWednesday: Lesson 3.2 Practice due 12/3\nThursday: Lesson 3.3 Practice due 12/4\nFriday: Complete any missing assignments"
-    },
-    {
-     "id": "bus-w14-1123",
-     "at": "2026-11-23T08:30:00-05:00",
-     "by": "Fatima Mrabet",
-     "text": "Week 14 November 23rd CJ\nMonday: U 2 Test due 12/2\nTuesday: Pricing Strategy due 12/3\nWednesday-Friday: Thanksgiving Break"
+     "text": "Week 15 December 1st CJ Monday: No School Tuesday: Lesson 3.1 Practice 3 and Mini Study Case due 12/2 Wednesday: Lesson 3.2 Practice due 12/3 Thursday: Lesson 3.3 Practice due 12/4 Friday : Complete any missing assignments"
     }
    ],
-   "updatedAt": "2026-12-02T22:05:27-05:00",
+   "updatedAt": "2026-12-03T22:03:54-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -86,7 +80,7 @@
      "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551357/materials/gp/8627227471",
+     "url": "",
      "src": ""
     },
     {
@@ -98,7 +92,7 @@
      "due": "2026-12-08",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551357/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -110,19 +104,19 @@
      "due": "2026-12-11",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551357/updates",
+     "url": "",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "calc-w15-1130",
+     "id": "8665948214",
      "at": "2026-11-30T18:11:00-05:00",
      "by": "Daniel Reich",
-     "text": "CJs for Week 15 (12/1-4)\nUpcoming Assessments: Acc 4.G-H Tuesday 12/8. Quiz 4.E-H Friday 12/11\nTuesday 12/1: 4.G Optimization, HW 4.G due Wednesday\nWednesday 12/2: 4.H L'Hospital's Rule, HW 4.H due Friday\nThursday 12/3: 4.H L'Hospital's Rule, HW 4.H due Friday\nFriday 12/4: Review of Unit 4-5"
+     "text": "CJs for Week 15 (12/1-4) Upcoming Assessments: Acc 4.G-H Tuesday 12/8, Quiz 4.E-H Friday 12/11. Tuesday 12/1: 4.G Optimization, HW 4.G due Wednesday. Wednesday 12/2: 4.H L'Hospital's Rule, HW 4.H due Friday. Thursday 12/3: 4.H L'Hospital's Rule, HW 4.H due Friday. Friday 12/4: Review of Unit 4-5"
     }
    ],
-   "updatedAt": "2026-12-02T22:05:27-05:00",
+   "updatedAt": "2026-12-03T22:03:54-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -141,7 +135,7 @@
      "due": "2026-12-11",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551521/materials/gp/8666372113",
+     "url": "",
      "src": ""
     },
     {
@@ -153,7 +147,7 @@
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "/course/8468551521/assessments/8638463161",
+     "url": "",
      "src": ""
     },
     {
@@ -165,7 +159,7 @@
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "/course/8468551531/assessments/8654865068",
+     "url": "",
      "src": ""
     },
     {
@@ -177,7 +171,7 @@
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "/course/8468551521/assessments/8657985645",
+     "url": "",
      "src": ""
     },
     {
@@ -185,23 +179,23 @@
      "kind": "tests",
      "n": "End of Unit 4 Exam",
      "tr": "",
-     "detail": "From the weekly post",
+     "detail": "",
      "due": "2026-12-11",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551531/updates",
+     "url": "",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "hug-1201",
+     "id": "8666241611",
      "at": "2026-12-01T07:28:00-05:00",
      "by": "Jared Kyaw",
-     "text": "Monday (11.30): No School\nTuesday (12.01): Review for Mid-Unit Exam. HW: Study for Exam, Chapter 9 Reading Guide (due 12.11). Mid-Unit 4 Exam: 12.02\nWednesday (12.02): Mid-Unit Exam. HW: Chapter 9 Reading Guide (due 12.11)\nThursday (12.03): Unit 4.5 Day 1 Notes. HW: Chapter 9 Reading Guide. End of Unit Exam: 12.11\nFriday (12.04): Unit 4.5 Day 2 Notes. HW: Exit Coordinate #22, Chapter 9 Reading Guide. End of Unit Exam: 12.11"
+     "text": "Monday (11.30) No School. Tuesday (12.01) Review for Mid-Unit Exam. HW: Study for Exam, Chapter 9 Reading Guide due 12.11.2026. Mid-Unit 4 Exam 12.02. Wednesday (12.02) Mid-Unit Exam. HW: Chapter 9 Reading Guide due 12.11. Thursday (12.03) Unit 4.5 Day 1 Notes. HW: Chapter 9 Reading Guide due 12.11. End of Unit Exam 12.11.2026. Friday (12.04) Unit 4.5 Day 2 Notes. HW: Exit Coordinate #22, Chapter 9 Reading Guide due 12.11. End of Unit Exam 12.11.2026"
     }
    ],
-   "updatedAt": "2026-12-02T22:05:27-05:00",
+   "updatedAt": "2026-12-03T22:03:54-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -220,7 +214,7 @@
      "due": "2026-12-04",
      "dueTime": "23:59",
      "dueNote": "",
-     "url": "/course/8468551473/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -232,19 +226,19 @@
      "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551473/updates",
+     "url": "",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "lit-w16-1201",
+     "id": "8667196511",
      "at": "2026-12-01T11:59:00-05:00",
      "by": "Celleste Stafford",
-     "text": "Week 16 CJ (12/1 - 12/4)\nMonday: No School\nTuesday: End of Novel Discussion. HW: Blog Post due TOMORROW (Comments due Friday)\nWednesday: Sonnets. HW: Blog Comments due Friday\nThursday: Sonnets. HW: Blog Comments due Friday\nFriday: FRQ Friday. HW: Blog Comments due by 11:59 pm"
+     "text": "Week 16 CJ (12/1 - 12/4) Monday No School. Tuesday End of Novel Discussion HW: Blog Post due TOMORROW (Comments due Friday). Wednesday Sonnets HW: Blog Comments due Friday. Thursday Sonnets HW: Blog Comments due Friday. Friday FRQ Friday HW: Blog Comments due by 11:59 pm"
     }
    ],
-   "updatedAt": "2026-12-02T22:05:27-05:00",
+   "updatedAt": "2026-12-03T22:03:54-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -263,7 +257,7 @@
      "due": "2026-12-03",
      "dueTime": "07:30",
      "dueNote": "",
-     "url": "/assignment/8666115443",
+     "url": "",
      "src": ""
     },
     {
@@ -275,7 +269,7 @@
      "due": "2026-12-03",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551619/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -287,7 +281,19 @@
      "due": "2026-12-07",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551619/updates",
+     "url": "",
+     "src": ""
+    },
+    {
+     "id": "sgy-8670384428",
+     "kind": "hw",
+     "n": "Lesson Wrap Up: Jackson and Federal Power",
+     "tr": "",
+     "detail": "Discussion post, 6-8 sentences, graded as accuracy",
+     "due": "",
+     "dueTime": "",
+     "dueNote": "no due date yet",
+     "url": "",
      "src": ""
     },
     {
@@ -295,23 +301,23 @@
      "kind": "tests",
      "n": "CFU",
      "tr": "",
-     "detail": "From the Week 15 post",
+     "detail": "",
      "due": "2026-12-09",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551619/updates",
+     "url": "",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "apush-w15-1130",
+     "id": "8665725532",
      "at": "2026-11-30T15:24:00-05:00",
      "by": "Taylor Browne",
-     "text": "Week 15: 12/1-12/4\nMonday: Thanksgiving Break, No School\nTuesday: Jackson and Federal Power Pt. 1. HW: Complete Jackson Evidence Lab, due Thursday. Upcoming: CFU 12/9\nWednesday: Jackson and Federal Power Pt. 2. HW: Complete MCQ Practice on AP Classroom, due tomorrow. Upcoming: CFU 12/9\nThursday: Second Great Awakening. HW: Complete today's class notes. Upcoming: CFU 12/9\nFriday: Antebellum Reform Movements. HW: Complete Class Notes, Evidence Lab and Lesson Wrap Up, due Monday. Upcoming: CFU 12/9"
+     "text": "Week 15: 12/1-12/4. Monday: Thanksgiving Break, No School. Tuesday: Jackson and Federal Power Pt. 1, HW: Complete Jackson Evidence Lab, due Thursday. Wednesday: Jackson and Federal Power Pt. 2, HW: Complete MCQ Practice on AP Classroom, due tomorrow. Thursday: Second Great Awakening, HW: Complete today's class notes. Friday: Antebellum Reform Movements, HW: Complete Class Notes, Evidence Lab and Lesson Wrap Up, due Monday. Upcoming: CFU 12/9"
     }
    ],
-   "updatedAt": "2026-12-02T22:05:27-05:00",
+   "updatedAt": "2026-12-03T22:03:54-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -320,16 +326,29 @@
   "honors-physics--kevin-gilbert": {
    "title": "Honors Physics",
    "teacher": "Kevin Gilbert",
-   "items": [],
-   "posts": [
+   "items": [
     {
-     "id": "phys-w15-1201",
-     "at": "2026-12-01T11:58:00-05:00",
-     "by": "Kevin Gilbert",
-     "text": "CJ Week 15:\n30 Thanksgiving Break. 1 Torque. 2 Torque at an angle. 3 Practice Torque questions. 4 Circular motion review"
+     "id": "sgy-8669901995",
+     "kind": "hw",
+     "n": "Circular Motion Practice 1",
+     "tr": "",
+     "detail": "Ch 7 Practice Problems 11-15",
+     "due": "2026-12-04",
+     "dueTime": "23:59",
+     "dueNote": "",
+     "url": "",
+     "src": ""
     }
    ],
-   "updatedAt": "2026-12-02T22:05:27-05:00",
+   "posts": [
+    {
+     "id": "8667191599",
+     "at": "2026-12-01T11:58:00-05:00",
+     "by": "Kevin Gilbert",
+     "text": "CJ Week 15: Mon 30 Thanksgiving Break. Tue 1 Torque. Wed 2 Torque at an angle. Thu 3 Practice Torque questions. Fri 4 Circular motion review"
+    }
+   ],
+   "updatedAt": "2026-12-03T22:03:54-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -348,7 +367,7 @@
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "/course/8468551895/materials/link/view/8656682942",
+     "url": "",
      "src": ""
     },
     {
@@ -356,29 +375,29 @@
      "kind": "tests",
      "n": "L12 word quiz 1",
      "tr": "",
-     "detail": "Fri 12/4",
+     "detail": "Week 15 post says Fri 12/4",
      "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551895/updates",
+     "url": "",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "man-w15-1130",
+     "id": "8666055893",
      "at": "2026-11-30T21:32:00-05:00",
      "by": "Yalan Li",
-     "text": "M11 Weekly CJ --W 15\nMon- No School\nTues.- L12 Info packet page 44 A & Practice packet page 29 ABC due Wed.\nWed- Fri. -word quiz sheet due Wed. Word quiz Fri."
+     "text": "M11 Weekly CJ, W 15. Mon: No School. Tues: L12 Info packet page 44 A and Practice packet page 29 ABC due Wed. Wed-Fri: word quiz sheet due Wed. Word quiz Fri."
     }
    ],
-   "updatedAt": "2026-12-02T22:05:27-05:00",
+   "updatedAt": "2026-12-03T22:03:54-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
    "sections": []
   }
  },
- "updated": "2026-12-03T08:33:02-05:00",
+ "updated": "2026-12-03T22:03:55-05:00",
  "owner": "aquarius4310"
 }
