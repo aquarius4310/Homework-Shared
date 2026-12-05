@@ -13,7 +13,7 @@
      "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551348/updates",
      "src": ""
     },
     {
@@ -22,22 +22,34 @@
      "n": "Saving Accounts-Banks and Credit Unions",
      "tr": "",
      "detail": "Team project, compare savings accounts, bank vs credit union, PowerPoint",
-     "due": "2026-12-07",
+     "due": "2026-12-10",
      "dueTime": "23:59",
      "dueNote": "",
-     "url": "",
+     "url": "/assignment/8669330986",
+     "src": ""
+    },
+    {
+     "id": "sgy-8568958286",
+     "kind": "hw",
+     "n": "Business Canvas Project",
+     "tr": "",
+     "detail": "Long project across Units 1-4",
+     "due": "",
+     "dueTime": "",
+     "dueNote": "no due date yet",
+     "url": "/course/8468551348/materials/gp/8568958286",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "8666545682",
+     "id": "46719323205",
      "at": "2026-12-01T08:59:00-05:00",
      "by": "Fatima Mrabet",
      "text": "Week 15 December 1st CJ Monday: No School Tuesday: Lesson 3.1 Practice 3 and Mini Study Case due 12/2 Wednesday: Lesson 3.2 Practice due 12/3 Thursday: Lesson 3.3 Practice due 12/4 Friday : Complete any missing assignments"
     }
    ],
-   "updatedAt": "2026-12-03T22:03:54-05:00",
+   "updatedAt": "2026-12-04T22:04:22-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -56,19 +68,19 @@
      "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551357/materials/gp/8627227471",
      "src": ""
     },
     {
      "id": "calc-acc-4gh-1208",
      "kind": "tests",
-     "n": "Acc 4.G-H",
+     "n": "Acc 4.4 (Topics 4.G-H)",
      "tr": "",
      "detail": "Optimization and L'Hospital's Rule",
      "due": "2026-12-08",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551357/updates",
      "src": ""
     },
     {
@@ -80,19 +92,19 @@
      "due": "2026-12-11",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551357/updates",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "8665948214",
+     "id": "46715624349",
      "at": "2026-11-30T18:11:00-05:00",
      "by": "Daniel Reich",
-     "text": "CJs for Week 15 (12/1-4) Upcoming Assessments: Acc 4.G-H Tuesday 12/8, Quiz 4.E-H Friday 12/11. Tuesday 12/1: 4.G Optimization, HW 4.G due Wednesday. Wednesday 12/2: 4.H L'Hospital's Rule, HW 4.H due Friday. Thursday 12/3: 4.H L'Hospital's Rule, HW 4.H due Friday. Friday 12/4: Review of Unit 4-5"
+     "text": "CJs for Week 15 (12/1-4) Upcoming Assessments: Acc 4.G-H Tuesday 12/8. Quiz 4.E-H Friday 12/11. Tuesday 12/1: 4.G Optimization, HW 4.G due Wednesday. Wednesday 12/2: 4.H L'Hospital's Rule, HW 4.H due Friday. Thursday 12/3: 4.H L'Hospital's Rule, HW 4.H due Friday. Friday 12/4: Review of Unit 4-5"
     }
    ],
-   "updatedAt": "2026-12-03T22:03:54-05:00",
+   "updatedAt": "2026-12-04T22:04:22-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -107,47 +119,23 @@
      "kind": "hw",
      "n": "Chapter 9 AMSCO Reading Guide",
      "tr": "",
-     "detail": "Political Boundaries and Forms of Governance. 20 questions plus vocab chart",
+     "detail": "Political Boundaries and Forms of Governance",
      "due": "2026-12-11",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551521/materials/gp/8666372113",
      "src": ""
     },
     {
-     "id": "sgy-8638463161",
+     "id": "sgy-8671349533",
      "kind": "hw",
-     "n": "Exit Coordinate #17",
+     "n": "Exit Coordinate #22",
      "tr": "",
-     "detail": "Came out Fri Nov 6",
+     "detail": "Came out Fri Dec 4",
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "",
-     "src": ""
-    },
-    {
-     "id": "sgy-8654865068",
-     "kind": "hw",
-     "n": "Exit Coordinate #20",
-     "tr": "",
-     "detail": "Came out Tue Nov 17",
-     "due": "",
-     "dueTime": "",
-     "dueNote": "no due date yet",
-     "url": "",
-     "src": ""
-    },
-    {
-     "id": "sgy-8657985645",
-     "kind": "hw",
-     "n": "Exit Coordinate #21",
-     "tr": "",
-     "detail": "Came out Wed Nov 25",
-     "due": "",
-     "dueTime": "",
-     "dueNote": "no due date yet",
-     "url": "",
+     "url": "/course/8468551521/assessments/8671349533",
      "src": ""
     },
     {
@@ -159,19 +147,19 @@
      "due": "2026-12-11",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551531/updates",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "8666241611",
+     "id": "46717929482",
      "at": "2026-12-01T07:28:00-05:00",
      "by": "Jared Kyaw",
-     "text": "Monday (11.30) No School. Tuesday (12.01) Review for Mid-Unit Exam. HW: Study for Exam, Chapter 9 Reading Guide due 12.11.2026. Mid-Unit 4 Exam 12.02. Wednesday (12.02) Mid-Unit Exam. HW: Chapter 9 Reading Guide due 12.11. Thursday (12.03) Unit 4.5 Day 1 Notes. HW: Chapter 9 Reading Guide due 12.11. End of Unit Exam 12.11.2026. Friday (12.04) Unit 4.5 Day 2 Notes. HW: Exit Coordinate #22, Chapter 9 Reading Guide due 12.11. End of Unit Exam 12.11.2026"
+     "text": "Monday (11.30) No School. Tuesday (12.01) Review for Mid-Unit Exam. HW: Study for Exam, Chapter 9 Reading Guide due 12.11.2026. Mid-Unit 4 Exam: 12.02. Wednesday (12.02) Mid-Unit Exam. HW: Chapter 9 Reading Guide due 12.11. Thursday (12.03) Unit 4.5 Day 1 Notes. HW: Chapter 9 Reading Guide due 12.11. End of Unit Exam: 12.11.2026. Friday (12.04) Unit 4.5 Day 2 Notes. HW: Exit Coordinate #22, Chapter 9 Reading Guide due 12.11. End of Unit Exam: 12.11.2026"
     }
    ],
-   "updatedAt": "2026-12-03T22:03:54-05:00",
+   "updatedAt": "2026-12-04T22:04:22-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -190,7 +178,7 @@
      "due": "2026-12-04",
      "dueTime": "23:59",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551473/updates",
      "src": ""
     },
     {
@@ -202,19 +190,19 @@
      "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551473/updates",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "8667196511",
+     "id": "46724667814",
      "at": "2026-12-01T11:59:00-05:00",
      "by": "Celleste Stafford",
      "text": "Week 16 CJ (12/1 - 12/4) Monday No School. Tuesday End of Novel Discussion HW: Blog Post due TOMORROW (Comments due Friday). Wednesday Sonnets HW: Blog Comments due Friday. Thursday Sonnets HW: Blog Comments due Friday. Friday FRQ Friday HW: Blog Comments due by 11:59 pm"
     }
    ],
-   "updatedAt": "2026-12-03T22:03:54-05:00",
+   "updatedAt": "2026-12-04T22:04:22-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -225,15 +213,27 @@
    "teacher": "Taylor Browne",
    "items": [
     {
+     "id": "sgy-8671801338",
+     "kind": "hw",
+     "n": "Lesson Wrap Up: Second Great Awakening",
+     "tr": "",
+     "detail": "Discussion post, 6-8 sentences",
+     "due": "2026-12-04",
+     "dueTime": "12:00",
+     "dueNote": "",
+     "url": "/course/8468551619/materials/discussion/view/8671801338",
+     "src": ""
+    },
+    {
      "id": "cj-apush-reform",
      "kind": "hw",
-     "n": "Antebellum Reform Evidence Lab and Lesson Wrap Up",
+     "n": "Antebellum Reform class notes",
      "tr": "",
-     "detail": "Assigned Fri 12/4, also finish class notes",
+     "detail": "Evidence Lab #6 was deleted, finish class notes, checked Mon",
      "due": "2026-12-07",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551619/updates",
      "src": ""
     },
     {
@@ -241,11 +241,11 @@
      "kind": "hw",
      "n": "Lesson Wrap Up: Jackson and Federal Power",
      "tr": "",
-     "detail": "Discussion post, 6-8 sentences, graded as accuracy",
+     "detail": "Discussion post, 6-8 sentences",
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "",
+     "url": "/course/8468551619/materials/discussion/view/8670384428",
      "src": ""
     },
     {
@@ -257,19 +257,25 @@
      "due": "2026-12-09",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551619/updates",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "8665725532",
+     "id": "46780956975",
+     "at": "2026-12-04T12:28:00-05:00",
+     "by": "Taylor Browne",
+     "text": "Hi Class! Due to issues with the PowerPoint not loading properly, Evidence Lab #6: Women's Rights has been deleted. Instead, please complete your class notes on Antebellum Reform Movements for homework. These notes will be checked on Monday for a completion grade. Please check the Updates section on schoology for this week CJ entries that were posted earlier this week."
+    },
+    {
+     "id": "46713572826",
      "at": "2026-11-30T15:24:00-05:00",
      "by": "Taylor Browne",
-     "text": "Week 15: 12/1-12/4. Monday: Thanksgiving Break, No School. Tuesday: Jackson and Federal Power Pt. 1, HW: Complete Jackson Evidence Lab, due Thursday. Wednesday: Jackson and Federal Power Pt. 2, HW: Complete MCQ Practice on AP Classroom, due tomorrow. Thursday: Second Great Awakening, HW: Complete today's class notes. Friday: Antebellum Reform Movements, HW: Complete Class Notes, Evidence Lab and Lesson Wrap Up, due Monday. Upcoming: CFU 12/9"
+     "text": "Week 15: 12/1-12/4. Mon: Thanksgiving Break, No School. Tue: Jackson and Federal Power Pt. 1, HW: Complete Jackson Evidence Lab, due Thursday. Wed: Jackson and Federal Power Pt. 2, HW: Complete MCQ Practice on AP Classroom, due tomorrow. Thu: Second Great Awakening, HW: Complete today's class notes. Fri: Antebellum Reform Movements, HW: Complete Class Notes, Evidence Lab and Lesson Wrap Up, due Monday. Upcoming: CFU 12/9"
     }
    ],
-   "updatedAt": "2026-12-03T22:03:54-05:00",
+   "updatedAt": "2026-12-04T22:04:22-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -288,19 +294,31 @@
      "due": "2026-12-04",
      "dueTime": "23:59",
      "dueNote": "",
-     "url": "",
+     "url": "/assignment/8669901995",
+     "src": ""
+    },
+    {
+     "id": "sgy-8671408369",
+     "kind": "hw",
+     "n": "Circular Motion Practice 2",
+     "tr": "",
+     "detail": "Problems 18-25",
+     "due": "2026-12-07",
+     "dueTime": "23:59",
+     "dueNote": "",
+     "url": "/assignment/8671408369",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "8667191599",
+     "id": "46724627106",
      "at": "2026-12-01T11:58:00-05:00",
      "by": "Kevin Gilbert",
      "text": "CJ Week 15: Mon 30 Thanksgiving Break. Tue 1 Torque. Wed 2 Torque at an angle. Thu 3 Practice Torque questions. Fri 4 Circular motion review"
     }
    ],
-   "updatedAt": "2026-12-03T22:03:54-05:00",
+   "updatedAt": "2026-12-04T22:04:22-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -311,6 +329,30 @@
    "teacher": "Yalan Li",
    "items": [
     {
+     "id": "cj-man-p1-writing",
+     "kind": "hw",
+     "n": "Practice packet Part 1 Writing",
+     "tr": "",
+     "detail": "IC L12 Practice packet. Do Mon-Tue",
+     "due": "",
+     "dueTime": "",
+     "dueNote": "no due date yet",
+     "url": "/course/8468551895/materials/gp/8656673320",
+     "src": ""
+    },
+    {
+     "id": "cj-man-storyjumper",
+     "kind": "hw",
+     "n": "Story Jumper typing and recording",
+     "tr": "",
+     "detail": "Practice the Part 1 text",
+     "due": "2026-12-14",
+     "dueTime": "",
+     "dueNote": "",
+     "url": "/course/8468551895/updates",
+     "src": ""
+    },
+    {
      "id": "sgy-8656682942",
      "kind": "hw",
      "n": "Blooket L12-1 vocab assignment",
@@ -319,7 +361,7 @@
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "",
+     "url": "/course/8468551895/materials/link/view/8656682942",
      "src": ""
     },
     {
@@ -327,29 +369,35 @@
      "kind": "tests",
      "n": "L12 word quiz 1",
      "tr": "",
-     "detail": "Week 15 post says Fri 12/4",
+     "detail": "",
      "due": "2026-12-04",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551895/updates",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "8666055893",
+     "id": "46789019897",
+     "at": "2026-12-04T16:47:00-05:00",
+     "by": "Yalan Li",
+     "text": "M11 Weekly CJ --W 16 Mon..Tues. Complete Practice packet Part 1 Writing. Tues. - Fri. Practice the part1 text. work on the story jumper. type and recording due Mon."
+    },
+    {
+     "id": "46716693149",
      "at": "2026-11-30T21:32:00-05:00",
      "by": "Yalan Li",
-     "text": "M11 Weekly CJ, W 15. Mon: No School. Tues: L12 Info packet page 44 A and Practice packet page 29 ABC due Wed. Wed-Fri: word quiz sheet due Wed. Word quiz Fri."
+     "text": "M11 Weekly CJ --W 15 Mon- No School Tues.- L12 Info packet page 44 A & Practice packet page 29 ABCD due Wed. Wed- Fri. -word quiz sheet due Wed. Word quiz Fri."
     }
    ],
-   "updatedAt": "2026-12-03T22:03:54-05:00",
+   "updatedAt": "2026-12-04T22:04:22-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
    "sections": []
   }
  },
- "updated": "2026-12-04T14:46:09-05:00",
+ "updated": "2026-12-04T22:04:22-05:00",
  "owner": "aquarius4310"
 }
