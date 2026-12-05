@@ -5,18 +5,6 @@
    "teacher": "Fatima Mrabet",
    "items": [
     {
-     "id": "cj-bus-33-practice",
-     "kind": "hw",
-     "n": "Lesson 3.3 Practice",
-     "tr": "",
-     "detail": "From the Week 15 post",
-     "due": "2026-12-04",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551348/updates",
-     "src": ""
-    },
-    {
      "id": "sgy-8669330986",
      "kind": "hw",
      "n": "Saving Accounts-Banks and Credit Unions",
@@ -59,18 +47,6 @@
    "title": "AP Calculus AB",
    "teacher": "Daniel Reich",
    "items": [
-    {
-     "id": "calc-4h",
-     "kind": "hw",
-     "n": "HW 4.H L'Hospital's Rule",
-     "tr": "",
-     "detail": "Section 5.6 (p.369) #2,7,17,21,23,29,33,35,65,79-80,97",
-     "due": "2026-12-04",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551357/materials/gp/8627227471",
-     "src": ""
-    },
     {
      "id": "calc-acc-4gh-1208",
      "kind": "tests",
@@ -168,32 +144,7 @@
   "ap-english-literature-composition--celleste-stafford": {
    "title": "AP English Literature & Composition",
    "teacher": "Celleste Stafford",
-   "items": [
-    {
-     "id": "cj-lit-blog2-comments",
-     "kind": "hw",
-     "n": "Blog #2 comments",
-     "tr": "",
-     "detail": "Due Friday by 11:59 pm",
-     "due": "2026-12-04",
-     "dueTime": "23:59",
-     "dueNote": "",
-     "url": "/course/8468551473/updates",
-     "src": ""
-    },
-    {
-     "id": "cj-lit-frq-1204",
-     "kind": "tests",
-     "n": "FRQ Friday (Mastery)",
-     "tr": "",
-     "detail": "",
-     "due": "2026-12-04",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551473/updates",
-     "src": ""
-    }
-   ],
+   "items": [],
    "posts": [
     {
      "id": "46724667814",
@@ -212,18 +163,6 @@
    "title": "AP U.S. History",
    "teacher": "Taylor Browne",
    "items": [
-    {
-     "id": "sgy-8671801338",
-     "kind": "hw",
-     "n": "Lesson Wrap Up: Second Great Awakening",
-     "tr": "",
-     "detail": "Discussion post, 6-8 sentences",
-     "due": "2026-12-04",
-     "dueTime": "12:00",
-     "dueNote": "",
-     "url": "/course/8468551619/materials/discussion/view/8671801338",
-     "src": ""
-    },
     {
      "id": "cj-apush-reform",
      "kind": "hw",
@@ -285,18 +224,6 @@
    "title": "Honors Physics",
    "teacher": "Kevin Gilbert",
    "items": [
-    {
-     "id": "sgy-8669901995",
-     "kind": "hw",
-     "n": "Circular Motion Practice 1",
-     "tr": "",
-     "detail": "Ch 7 Practice Problems 11-15",
-     "due": "2026-12-04",
-     "dueTime": "23:59",
-     "dueNote": "",
-     "url": "/assignment/8669901995",
-     "src": ""
-    },
     {
      "id": "sgy-8671408369",
      "kind": "hw",
@@ -363,18 +290,6 @@
      "dueNote": "no due date yet",
      "url": "/course/8468551895/materials/link/view/8656682942",
      "src": ""
-    },
-    {
-     "id": "cj-man-l12-quiz1",
-     "kind": "tests",
-     "n": "L12 word quiz 1",
-     "tr": "",
-     "detail": "",
-     "due": "2026-12-04",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551895/updates",
-     "src": ""
     }
    ],
    "posts": [
@@ -398,6 +313,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-04T22:04:22-05:00",
+ "updated": "2026-12-05T14:21:44-05:00",
  "owner": "aquarius4310"
 }
