@@ -285,30 +285,6 @@
    "teacher": "Taylor Browne",
    "items": [
     {
-     "id": "cj-apush-reform-wrap",
-     "kind": "hw",
-     "n": "Antebellum Reform Lesson Wrap",
-     "tr": "",
-     "detail": "Due tonight",
-     "due": "2026-12-07",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551619/updates",
-     "src": ""
-    },
-    {
-     "id": "cj-apush-reform",
-     "kind": "hw",
-     "n": "Antebellum Reform class notes",
-     "tr": "",
-     "detail": "Checked Mon for completion",
-     "due": "2026-12-07",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551619/updates",
-     "src": ""
-    },
-    {
      "id": "cj-apush-notes-1210",
      "kind": "hw",
      "n": "Class notes, Society of the South",
@@ -405,18 +381,6 @@
    "title": "Honors Physics",
    "teacher": "Kevin Gilbert",
    "items": [
-    {
-     "id": "sgy-8671408369",
-     "kind": "hw",
-     "n": "Circular Motion Practice 2",
-     "tr": "",
-     "detail": "Problems 18-25, upload picture or answers",
-     "due": "2026-12-07",
-     "dueTime": "23:59",
-     "dueNote": "",
-     "url": "/assignment/8671408369",
-     "src": ""
-    },
     {
      "id": "sgy-8673776914",
      "kind": "hw",
@@ -524,6 +488,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-07T22:06:36-05:00",
+ "updated": "2026-12-08T17:27:12-05:00",
  "owner": "aquarius4310"
 }
