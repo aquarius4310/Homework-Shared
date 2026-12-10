@@ -60,18 +60,6 @@
    "teacher": "Daniel Reich",
    "items": [
     {
-     "id": "sgy-8674670270",
-     "kind": "hw",
-     "n": "Unit 4-5 MCQ Review Worksheet",
-     "tr": "",
-     "detail": "Q1-40, no calculator, show work",
-     "due": "2026-12-08",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551357/materials/gp/8674670270",
-     "src": "schoology"
-    },
-    {
      "id": "calc-6a",
      "kind": "hw",
      "n": "HW 6.A Antiderivatives and Indefinite Integration",
@@ -81,18 +69,6 @@
      "dueTime": "",
      "dueNote": "",
      "url": "/course/8468551357/materials/gp/8500686069",
-     "src": "schoology"
-    },
-    {
-     "id": "calc-acc-4gh-1208",
-     "kind": "tests",
-     "n": "Acc 4.G-H",
-     "tr": "",
-     "detail": "Optimization and L'Hospital's Rule",
-     "due": "2026-12-08",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551357/updates",
      "src": "schoology"
     },
     {
@@ -352,18 +328,6 @@
    "teacher": "Kevin Gilbert",
    "items": [
     {
-     "id": "sgy-8673776914",
-     "kind": "hw",
-     "n": "Circular Motion Problem set 3",
-     "tr": "",
-     "detail": "Problems 26-34",
-     "due": "2026-12-08",
-     "dueTime": "23:59",
-     "dueNote": "",
-     "url": "/assignment/8673776914",
-     "src": "schoology"
-    },
-    {
      "id": "sgy-8675732347",
      "kind": "hw",
      "n": "Circular Motion Practice Problems 4",
@@ -407,30 +371,6 @@
    "teacher": "Yalan Li",
    "items": [
     {
-     "id": "cj-man-p1-writing",
-     "kind": "hw",
-     "n": "Practice packet Part 1 Writing",
-     "tr": "",
-     "detail": "IC L12 Practice packet",
-     "due": "2026-12-08",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551895/materials/gp/8656673320",
-     "src": "schoology"
-    },
-    {
-     "id": "cj-man-recap-47e",
-     "kind": "hw",
-     "n": "Recap the text p.47 E",
-     "tr": "",
-     "detail": "p.47 E",
-     "due": "2026-12-08",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551895/materials/gp/8656675458",
-     "src": "schoology"
-    },
-    {
      "id": "cj-man-storyjumper",
      "kind": "hw",
      "n": "Story Jumper, type and recording",
@@ -458,6 +398,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-08T22:04:00-05:00",
+ "updated": "2026-12-09T20:33:24-05:00",
  "owner": "aquarius4310"
 }
