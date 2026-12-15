@@ -58,20 +58,7 @@
   "ap-calculus-ab--daniel-reich": {
    "title": "AP Calculus AB",
    "teacher": "Daniel Reich",
-   "items": [
-    {
-     "id": "calc-6a",
-     "kind": "hw",
-     "n": "HW 6.A Antiderivatives and Indefinite Integration",
-     "tr": "",
-     "detail": "Section 4.1 (p.255) #1-2,5-6,11-14,29-34,37,40,67-68,73-78",
-     "due": "2026-12-14",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551357/materials/gp/8500686069",
-     "src": ""
-    }
-   ],
+   "items": [],
    "posts": [
     {
      "id": "46798235764",
@@ -90,18 +77,6 @@
    "title": "AP Human Geography",
    "teacher": "Jared Kyaw",
    "items": [
-    {
-     "id": "sgy-8682619020",
-     "kind": "hw",
-     "n": "Exit Coordinate #26",
-     "tr": "",
-     "detail": "Schoology assessment",
-     "due": "2026-12-14",
-     "dueTime": "23:59",
-     "dueNote": "",
-     "url": "/course/8468551521/assessments/8682619020",
-     "src": ""
-    },
     {
      "id": "cj-hug-eou-exam-1211",
      "kind": "tests",
@@ -374,6 +349,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-14T22:04:48-05:00",
+ "updated": "2026-12-15T03:44:25-05:00",
  "owner": "aquarius4310"
 }
