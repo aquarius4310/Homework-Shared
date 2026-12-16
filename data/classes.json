@@ -78,18 +78,6 @@
    "teacher": "Jared Kyaw",
    "items": [
     {
-     "id": "sgy-8684363066",
-     "kind": "hw",
-     "n": "Practice FRQs",
-     "tr": "",
-     "detail": "Online assessment in Unit 4 Activities",
-     "due": "2026-12-15",
-     "dueTime": "23:59",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
-    {
      "id": "cj-hug-eou-exam-1211",
      "kind": "tests",
      "n": "End of Unit 4 Exam",
@@ -120,18 +108,6 @@
    "title": "AP English Literature & Composition",
    "teacher": "Celleste Stafford",
    "items": [
-    {
-     "id": "cj-lit-sc45-questions",
-     "kind": "hw",
-     "n": "Hamlet Act 1 Scene 4 and 5 questions",
-     "tr": "",
-     "detail": "Study guide questions 17-21",
-     "due": "2026-12-15",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
     {
      "id": "cj-lit-act1-questions",
      "kind": "hw",
@@ -234,18 +210,6 @@
      "dueNote": "no due date yet",
      "url": "",
      "src": ""
-    },
-    {
-     "id": "cj-apush-unit-exam-1214",
-     "kind": "tests",
-     "n": "Unit 4 Exam",
-     "tr": "",
-     "detail": "",
-     "due": "2026-12-15",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
-     "src": ""
     }
    ],
    "posts": [
@@ -265,20 +229,7 @@
   "honors-physics--kevin-gilbert": {
    "title": "Honors Physics",
    "teacher": "Kevin Gilbert",
-   "items": [
-    {
-     "id": "cj-phys-test-1215",
-     "kind": "tests",
-     "n": "Circular Motion Test",
-     "tr": "",
-     "detail": "Review is on Schoology",
-     "due": "2026-12-15",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    }
-   ],
+   "items": [],
    "posts": [
     {
      "id": "46909127485",
@@ -361,6 +312,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-15T22:04:27-05:00",
+ "updated": "2026-12-16T00:04:16-05:00",
  "owner": "aquarius4310"
 }
