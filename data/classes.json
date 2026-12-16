@@ -13,7 +13,7 @@
      "due": "2026-12-16",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551348/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -25,7 +25,7 @@
      "due": "2026-12-17",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551348/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -37,7 +37,7 @@
      "due": "2026-12-18",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551348/updates",
+     "url": "",
      "src": ""
     }
    ],
@@ -46,10 +46,10 @@
      "id": "46897298868",
      "at": "2026-12-13T18:58:00-05:00",
      "by": "Fatima Mrabet",
-     "text": "Week 17 December 14th CJ\nMonday: Class canceled\nTuesday: Lesson 3.5 HW due 12/16\nWednesday: Lesson 3.6 HW due 12/17\nThursday: Lesson 3.7 HW due 12/18\nFriday: Complete any missing assignments"
+     "text": "Week 17 December 14th CJ Monday: Class canceled Tuesday: Lesson 3.5 HW due 12/16 Wednesday: Lesson 3.6 HW due 12/17 Thursday: Lesson 3.7 HW due 12/18 Friday : Complete any missing assignments"
     }
    ],
-   "updatedAt": "2026-12-14T22:04:47-05:00",
+   "updatedAt": "2026-12-15T22:04:26-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -64,10 +64,10 @@
      "id": "46798235764",
      "at": "2026-12-07T08:33:00-05:00",
      "by": "Daniel Reich",
-     "text": "CJs for Week 16 (12/7-11)\nUpcoming Assessments: Acc 4.G-H Tuesday 12/8, Quiz 4.E-H Friday 12/11\nMon 12/7: Review of Unit 4-5, Unit 4-5 MCQ Review Worksheet due Tuesday\nTue 12/8: Review of Unit 4-5, Acc 4.G-H\nWed 12/9: 6.A Antiderivatives and Indefinite Integration, HW 6.A due Monday 12/14\nThu 12/10: 6.A, HW 6.A due Monday\nFri 12/11: Quiz 4.E-H"
+     "text": "CJs for Week 16 (12/7-11) Upcoming Assessments: Acc 4.G-H Tuesday 12/8 Quiz 4.E-H Friday 12/11 Monday 12/7 Review of Unit 4-5, Unit 4-5 MCQ Review Worksheet due Tuesday. Tuesday 12/8 Review of Unit 4-5, Acc 4.G-H. Wednesday 12/9 6.A Antiderivatives and Indefinite Integration, HW 6.A due Monday 12/14. Thursday 12/10 6.A, HW 6.A due Monday. Friday 12/11 Quiz 4.E-H"
     }
    ],
-   "updatedAt": "2026-12-14T22:04:47-05:00",
+   "updatedAt": "2026-12-15T22:04:26-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -78,6 +78,18 @@
    "teacher": "Jared Kyaw",
    "items": [
     {
+     "id": "sgy-8684363066",
+     "kind": "hw",
+     "n": "Practice FRQs",
+     "tr": "",
+     "detail": "Online assessment in Unit 4 Activities",
+     "due": "2026-12-15",
+     "dueTime": "23:59",
+     "dueNote": "",
+     "url": "",
+     "src": ""
+    },
+    {
      "id": "cj-hug-eou-exam-1211",
      "kind": "tests",
      "n": "End of Unit 4 Exam",
@@ -86,19 +98,19 @@
      "due": "2026-12-17",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551531/updates",
+     "url": "",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "46807030976",
-     "at": "2026-12-07T12:55:00-05:00",
+     "id": "46933197571",
+     "at": "2026-12-15T14:30:00-05:00",
      "by": "Jared Kyaw",
-     "text": "Mon 12.07: Spatial Starter #37, Unit 4.6 Notes. HW: Exit Coordinate #23. Exam: 12.17\nTue 12.08: Spatial Starter #38, Unit 4.7 Notes. HW: Exit Coordinate #24. Exam: 12.17\nWed 12.09: Spatial Starter #39, Unit 4.8 Notes. HW: Exit Coordinate #25. Exam: 12.17\nThu 12.10: Unit 4.9 Notes Day 1. No HW. Exam: 12.17\nFri 12.11: Spatial Starter #40, Unit 4.9 Notes Day 2. HW: Exit Coordinate #26. Exam: 12.17"
+     "text": "Monday: 12.14 Classwork: Unit 4.10 Notes Homework: Exit Coordinate #26 Exam: End of Unit 4 - Exam (12.17) Tuesday: 12.15 Classwork: FRQ Practice Homework: Study for Exam Wednesday: 12.16 Classwork: Review for Exam - Jeopardy Homework: Study for Exam Thursday: 12.17 Classwork: Unit 4 Exam Homework: N/A Friday: 12.18 Classwork: Extra Credit Activity Homework: Work through your reading guide if you'd like."
     }
    ],
-   "updatedAt": "2026-12-14T22:04:47-05:00",
+   "updatedAt": "2026-12-15T22:04:26-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -117,7 +129,7 @@
      "due": "2026-12-15",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551473/materials/gp/8471554348",
+     "url": "",
      "src": ""
     },
     {
@@ -129,7 +141,7 @@
      "due": "2026-12-16",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551473/materials/gp/8471554348",
+     "url": "",
      "src": ""
     },
     {
@@ -141,7 +153,7 @@
      "due": "2026-12-17",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551473/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -153,7 +165,7 @@
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "/course/8468551473/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -165,7 +177,7 @@
      "due": "2026-12-16",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551473/updates",
+     "url": "",
      "src": ""
     }
    ],
@@ -174,10 +186,10 @@
      "id": "46901356758",
      "at": "2026-12-14T08:48:00-05:00",
      "by": "Celleste Stafford",
-     "text": "Week 18 CJ (12/14 - 12/18)\nMonday: Act 1 scenes 4 and 5. HW: Complete scenes 4 and 5 questions, Act 1 Quiz Wednesday\nTuesday: Hamlet Act 1 Sc 6. HW: Finish Act 1 questions, Act 1 Quiz TOMORROW\nWednesday: Hamlet Act 1 Quiz. HW: Major Data Sheet- Setting and Characters\nThursday: Mrs. Wade Visit. HW: Wear Holiday Pajamas tomorrow\nFriday: Character Analysis. HW: Finish character analysis"
+     "text": "Week 18 CJ (12/14 - 12/18) Monday Act 1 scenes 4 and 5 HW: Complete scenes 4 and 5 questions, Act 1 Quiz Wednesday. Tuesday Hamlet Act 1 Sc 6 HW: Finish Act 1 questions, Act 1 Quiz TOMORROW. Wednesday Hamlet Act 1 Quiz HW: Major Data Sheet- Setting and Characters. Thursday Mrs. Wade Visit HW: Wear Holiday Pajamas tomorrow. Friday Character Analysis HW: Finish character analysis"
     }
    ],
-   "updatedAt": "2026-12-14T22:04:47-05:00",
+   "updatedAt": "2026-12-15T22:04:26-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -192,11 +204,11 @@
      "kind": "hw",
      "n": "Antebellum Reforms Then and Now Project",
      "tr": "",
-     "detail": "Extended to Thu",
+     "detail": "Poster plus Report Card. PDFs in Unit 4 Projects folder. Extended to Thu",
      "due": "2026-12-17",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551619/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -208,7 +220,7 @@
      "due": "2026-12-18",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551619/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -220,7 +232,7 @@
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "/course/8468551619/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -232,7 +244,7 @@
      "due": "2026-12-15",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551619/updates",
+     "url": "",
      "src": ""
     }
    ],
@@ -241,10 +253,10 @@
      "id": "46908473296",
      "at": "2026-12-14T12:17:00-05:00",
      "by": "Taylor Browne",
-     "text": "Week 17: 12/14-12/18\nMon: Unit 4 Review. HW: Study for Unit Exam. Upcoming: Unit Exam tomorrow, Then and Now Project due Wednesday\nTue: Unit 4 Exam. HW: Then and Now Project, extended to Thursday\nWed: Then & Now Project Work Day. HW: Complete Then & Now Project, due tomorrow\nThu: Manifest Destiny. HW: Complete evidence lab, due tomorrow\nFri: Mexican American War (early release day). HW: Work on Unit 5 Reading Guide"
+     "text": "Week 17: 12/14-12/18. Mon Unit 4 Review HW: Study for Unit Exam. Upcoming: Unit Exam tomorrow, Then and Now Project due Wednesday. Tue Unit 4 Exam HW: Finish Then and Now Project: Extended to Thursday. Wed Then & Now Project Work Day HW: Complete Then & Now Project: DUE TOMORROW. Thu Manifest Destiny HW: Complete evidence lab: due tomorrow. Fri Mexican American War (early release day) HW: Work on Unit 5 Reading Guide"
     }
    ],
-   "updatedAt": "2026-12-14T22:04:47-05:00",
+   "updatedAt": "2026-12-15T22:04:26-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -263,7 +275,7 @@
      "due": "2026-12-15",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551179/updates",
+     "url": "",
      "src": ""
     }
    ],
@@ -272,10 +284,10 @@
      "id": "46909127485",
      "at": "2026-12-14T12:34:00-05:00",
      "by": "Kevin Gilbert",
-     "text": "CJ Week 17:\n14 Test Review. 15 TEST! 16 Scientific Analysis using data. 17 Scientific Analysis using data. 18 Distance vs time Extra Credit"
+     "text": "CJ Week 17: 14 Test Review. 15 TEST! 16 Scientific Analysis using data. 17 Scientific Analysis using data. 18 Distance vs time Extra Credit"
     }
    ],
-   "updatedAt": "2026-12-14T22:04:47-05:00",
+   "updatedAt": "2026-12-15T22:04:26-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -294,7 +306,7 @@
      "due": "2026-12-16",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551895/materials/gp/8656675458",
+     "url": "",
      "src": ""
     },
     {
@@ -306,7 +318,7 @@
      "due": "2026-12-18",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551895/materials/gp/8656668753",
+     "url": "",
      "src": ""
     },
     {
@@ -318,7 +330,7 @@
      "due": "2027-01-14",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551895/updates",
+     "url": "",
      "src": ""
     },
     {
@@ -330,7 +342,7 @@
      "due": "2027-01-07",
      "dueTime": "",
      "dueNote": "",
-     "url": "/course/8468551895/updates",
+     "url": "",
      "src": ""
     }
    ],
@@ -339,16 +351,16 @@
      "id": "46899332234",
      "at": "2026-12-14T01:18:00-05:00",
      "by": "Yalan Li",
-     "text": "M11 Weekly CJ --W 17\nMon. Complete & Revise the info packet page 47 PartE Recap the story. due Wed\nTues. L12 part 2 word sheet due Fri. word quiz 1&2 on 1/7\nTyping & recording L12-1 dialauge & recap using story jumper due 1/14"
+     "text": "M11 Weekly CJ --W 17 Mon..- Complete & Revise the info packet page 47 PartE Recap the story. due Wed Tues. -. L12 part 2 word sheet due Fri. word quiz 1&2 on 1/7 Typing & recording L12-1 dialauge & recap using story jumper due 1/14"
     }
    ],
-   "updatedAt": "2026-12-14T22:04:47-05:00",
+   "updatedAt": "2026-12-15T22:04:26-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
    "sections": []
   }
  },
- "updated": "2026-12-15T03:44:25-05:00",
+ "updated": "2026-12-15T22:04:27-05:00",
  "owner": "aquarius4310"
 }
