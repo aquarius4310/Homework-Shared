@@ -5,27 +5,15 @@
    "teacher": "Fatima Mrabet",
    "items": [
     {
-     "id": "cj-bus-lesson35",
-     "kind": "hw",
-     "n": "Lesson 3.5 HW",
-     "tr": "",
-     "detail": "Assigned Tue",
-     "due": "2026-12-16",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
-    {
      "id": "cj-bus-lesson36",
      "kind": "hw",
      "n": "Lesson 3.6 HW",
      "tr": "",
-     "detail": "Assigned Wed",
+     "detail": "Assigned Wed. From the Week 17 post",
      "due": "2026-12-17",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551348/updates",
      "src": ""
     },
     {
@@ -33,23 +21,35 @@
      "kind": "hw",
      "n": "Lesson 3.7 HW",
      "tr": "",
-     "detail": "Assigned Thu",
+     "detail": "Assigned Thu. From the Week 17 post",
      "due": "2026-12-18",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551348/updates",
+     "src": ""
+    },
+    {
+     "id": "sgy-8568958286",
+     "kind": "hw",
+     "n": "Business Canvas Project",
+     "tr": "",
+     "detail": "Long project across Units 1-4",
+     "due": "",
+     "dueTime": "",
+     "dueNote": "no due date yet",
+     "url": "/course/8468551348/materials/gp/8568958286",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "46897298868",
+     "id": "8682194272",
      "at": "2026-12-13T18:58:00-05:00",
      "by": "Fatima Mrabet",
      "text": "Week 17 December 14th CJ Monday: Class canceled Tuesday: Lesson 3.5 HW due 12/16 Wednesday: Lesson 3.6 HW due 12/17 Thursday: Lesson 3.7 HW due 12/18 Friday : Complete any missing assignments"
     }
    ],
-   "updatedAt": "2026-12-15T22:04:26-05:00",
+   "updatedAt": "2026-12-16T22:01:45-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -61,13 +61,13 @@
    "items": [],
    "posts": [
     {
-     "id": "46798235764",
+     "id": "8673728477",
      "at": "2026-12-07T08:33:00-05:00",
      "by": "Daniel Reich",
      "text": "CJs for Week 16 (12/7-11) Upcoming Assessments: Acc 4.G-H Tuesday 12/8 Quiz 4.E-H Friday 12/11 Monday 12/7 Review of Unit 4-5, Unit 4-5 MCQ Review Worksheet due Tuesday. Tuesday 12/8 Review of Unit 4-5, Acc 4.G-H. Wednesday 12/9 6.A Antiderivatives and Indefinite Integration, HW 6.A due Monday 12/14. Thursday 12/10 6.A, HW 6.A due Monday. Friday 12/11 Quiz 4.E-H"
     }
    ],
-   "updatedAt": "2026-12-15T22:04:26-05:00",
+   "updatedAt": "2026-12-16T22:01:45-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -82,23 +82,23 @@
      "kind": "tests",
      "n": "End of Unit 4 Exam",
      "tr": "",
-     "detail": "",
+     "detail": "Weekly post confirms 12/17",
      "due": "2026-12-17",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551531/updates",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "46933197571",
+     "id": "8685430918",
      "at": "2026-12-15T14:30:00-05:00",
      "by": "Jared Kyaw",
-     "text": "Monday: 12.14 Classwork: Unit 4.10 Notes Homework: Exit Coordinate #26 Exam: End of Unit 4 - Exam (12.17) Tuesday: 12.15 Classwork: FRQ Practice Homework: Study for Exam Wednesday: 12.16 Classwork: Review for Exam - Jeopardy Homework: Study for Exam Thursday: 12.17 Classwork: Unit 4 Exam Homework: N/A Friday: 12.18 Classwork: Extra Credit Activity Homework: Work through your reading guide if you'd like."
+     "text": "Monday 12.14 Classwork: Unit 4.10 Notes Homework: Exit Coordinate #26 Exam: End of Unit 4 Exam (12.17). Tuesday 12.15 Classwork: FRQ Practice Homework: Study for Exam. Wednesday 12.16 Classwork: Review for Exam - Jeopardy Homework: Study for Exam. Thursday 12.17 Classwork: Unit 4 Exam Homework: N/A. Friday 12.18 Classwork: Extra Credit Activity Homework: Work through your reading guide if you'd like."
     }
    ],
-   "updatedAt": "2026-12-15T22:04:26-05:00",
+   "updatedAt": "2026-12-16T22:01:45-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -109,27 +109,15 @@
    "teacher": "Celleste Stafford",
    "items": [
     {
-     "id": "cj-lit-act1-questions",
-     "kind": "hw",
-     "n": "Finish Hamlet Act 1 questions",
-     "tr": "",
-     "detail": "Study guide questions 1-21",
-     "due": "2026-12-16",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
-    {
      "id": "cj-lit-data-sheet",
      "kind": "hw",
      "n": "Major Data Sheet, Setting and Characters",
      "tr": "",
-     "detail": "",
+     "detail": "From the Week 18 post",
      "due": "2026-12-17",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551473/updates",
      "src": ""
     },
     {
@@ -137,35 +125,29 @@
      "kind": "hw",
      "n": "Finish character analysis",
      "tr": "",
-     "detail": "Assigned Fri Dec 18",
+     "detail": "Assigned Fri Dec 18. From the Week 18 post",
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "",
-     "src": ""
-    },
-    {
-     "id": "cj-lit-act1-quiz",
-     "kind": "tests",
-     "n": "Hamlet Act 1 Quiz",
-     "tr": "",
-     "detail": "",
-     "due": "2026-12-16",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
+     "url": "/course/8468551473/updates",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "46901356758",
+     "id": "8682711365",
      "at": "2026-12-14T08:48:00-05:00",
      "by": "Celleste Stafford",
      "text": "Week 18 CJ (12/14 - 12/18) Monday Act 1 scenes 4 and 5 HW: Complete scenes 4 and 5 questions, Act 1 Quiz Wednesday. Tuesday Hamlet Act 1 Sc 6 HW: Finish Act 1 questions, Act 1 Quiz TOMORROW. Wednesday Hamlet Act 1 Quiz HW: Major Data Sheet- Setting and Characters. Thursday Mrs. Wade Visit HW: Wear Holiday Pajamas tomorrow. Friday Character Analysis HW: Finish character analysis"
+    },
+    {
+     "id": "8679694788",
+     "at": "2026-12-10T12:02:00-05:00",
+     "by": "Celleste Stafford",
+     "text": "Vocabulary Words for an Upcoming Quiz: Fortify Maelstrom Debonair Irrupt Extraneous Parse Dubious Optimization Listless Ephemeral Ruthless Stolid Impertinent Valorous Approbation Vehement Ostentatious Effrontery Fulsome Obscure Satiate Reticent Grotesque Disparate"
     }
    ],
-   "updatedAt": "2026-12-15T22:04:26-05:00",
+   "updatedAt": "2026-12-16T22:01:45-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -180,11 +162,11 @@
      "kind": "hw",
      "n": "Antebellum Reforms Then and Now Project",
      "tr": "",
-     "detail": "Poster plus Report Card. PDFs in Unit 4 Projects folder. Extended to Thu",
+     "detail": "Then and Now poster plus Report Card. PDFs in Unit 4 Projects folder. Extended to Thu",
      "due": "2026-12-17",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551619/updates",
      "src": ""
     },
     {
@@ -192,11 +174,11 @@
      "kind": "hw",
      "n": "Evidence Lab, Manifest Destiny",
      "tr": "",
-     "detail": "Assigned Thu",
+     "detail": "Assigned Thu, due Fri",
      "due": "2026-12-18",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551619/updates",
      "src": ""
     },
     {
@@ -204,23 +186,35 @@
      "kind": "hw",
      "n": "Unit 5 Reading Guide",
      "tr": "",
-     "detail": "Work on it Fri",
+     "detail": "Work on it Fri. Not posted on Schoology yet",
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
-     "url": "",
+     "url": "/course/8468551619/updates",
+     "src": ""
+    },
+    {
+     "id": "sgy-8670384428",
+     "kind": "hw",
+     "n": "Lesson Wrap Up: Jackson and Federal Power",
+     "tr": "",
+     "detail": "Discussion post, 6-8 sentences, graded as accuracy",
+     "due": "",
+     "dueTime": "",
+     "dueNote": "no due date yet",
+     "url": "/course/8468551619/materials/discussion/view/8670384428",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "46908473296",
+     "id": "8683399414",
      "at": "2026-12-14T12:17:00-05:00",
      "by": "Taylor Browne",
-     "text": "Week 17: 12/14-12/18. Mon Unit 4 Review HW: Study for Unit Exam. Upcoming: Unit Exam tomorrow, Then and Now Project due Wednesday. Tue Unit 4 Exam HW: Finish Then and Now Project: Extended to Thursday. Wed Then & Now Project Work Day HW: Complete Then & Now Project: DUE TOMORROW. Thu Manifest Destiny HW: Complete evidence lab: due tomorrow. Fri Mexican American War (early release day) HW: Work on Unit 5 Reading Guide"
+     "text": "Week 17: 12/14-12/18. Mon Unit 4 Review HW: Study for Unit Exam. Upcoming: Unit Exam tomorrow, Then and Now Project due Wednesday. Tue Unit 4 Exam HW: Then and Now Project extended to Thursday. Wed Then and Now Project Work Day HW: Complete Then and Now Project, due tomorrow. Thu Manifest Destiny HW: Complete evidence lab, due tomorrow. Fri Mexican American War (early release day) HW: Work on Unit 5 Reading Guide"
     }
    ],
-   "updatedAt": "2026-12-15T22:04:26-05:00",
+   "updatedAt": "2026-12-16T22:01:45-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -232,13 +226,13 @@
    "items": [],
    "posts": [
     {
-     "id": "46909127485",
+     "id": "8683452740",
      "at": "2026-12-14T12:34:00-05:00",
      "by": "Kevin Gilbert",
      "text": "CJ Week 17: 14 Test Review. 15 TEST! 16 Scientific Analysis using data. 17 Scientific Analysis using data. 18 Distance vs time Extra Credit"
     }
    ],
-   "updatedAt": "2026-12-15T22:04:26-05:00",
+   "updatedAt": "2026-12-16T22:01:45-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -249,18 +243,6 @@
    "teacher": "Yalan Li",
    "items": [
     {
-     "id": "cj-man-revise-47e",
-     "kind": "hw",
-     "n": "Complete and revise recap p.47 E",
-     "tr": "",
-     "detail": "Info packet p.47 Part E",
-     "due": "2026-12-16",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "",
-     "src": ""
-    },
-    {
      "id": "cj-man-l12p2-wordsheet",
      "kind": "hw",
      "n": "L12 part 2 word sheet",
@@ -269,7 +251,7 @@
      "due": "2026-12-18",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551895/materials/gp/8656668753",
      "src": ""
     },
     {
@@ -277,11 +259,23 @@
      "kind": "hw",
      "n": "StoryJumper L12-1 dialogue and recap, typing and recording",
      "tr": "",
-     "detail": "",
+     "detail": "From the W17 post",
      "due": "2027-01-14",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551895/updates",
+     "src": ""
+    },
+    {
+     "id": "sgy-8656682942",
+     "kind": "hw",
+     "n": "Blooket L12-1 vocab assignment",
+     "tr": "",
+     "detail": "Blooket link in the L12 Food folder",
+     "due": "",
+     "dueTime": "",
+     "dueNote": "no due date yet",
+     "url": "/course/8468551895/materials/link/view/8656682942",
      "src": ""
     },
     {
@@ -289,29 +283,29 @@
      "kind": "tests",
      "n": "L12 word quiz 1 and 2",
      "tr": "",
-     "detail": "",
+     "detail": "From the W17 post",
      "due": "2027-01-07",
      "dueTime": "",
      "dueNote": "",
-     "url": "",
+     "url": "/course/8468551895/updates",
      "src": ""
     }
    ],
    "posts": [
     {
-     "id": "46899332234",
+     "id": "8682384305",
      "at": "2026-12-14T01:18:00-05:00",
      "by": "Yalan Li",
-     "text": "M11 Weekly CJ --W 17 Mon..- Complete & Revise the info packet page 47 PartE Recap the story. due Wed Tues. -. L12 part 2 word sheet due Fri. word quiz 1&2 on 1/7 Typing & recording L12-1 dialauge & recap using story jumper due 1/14"
+     "text": "M11 Weekly CJ W17. Mon: Complete and revise the info packet page 47 Part E, recap the story, due Wed. Tues: L12 part 2 word sheet due Fri. Word quiz 1 and 2 on 1/7. Typing and recording L12-1 dialogue and recap using StoryJumper due 1/14"
     }
    ],
-   "updatedAt": "2026-12-15T22:04:26-05:00",
+   "updatedAt": "2026-12-16T22:01:45-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
    "sections": []
   }
  },
- "updated": "2026-12-16T15:20:08-05:00",
+ "updated": "2026-12-16T22:01:46-05:00",
  "owner": "aquarius4310"
 }
