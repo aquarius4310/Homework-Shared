@@ -5,18 +5,6 @@
    "teacher": "Fatima Mrabet",
    "items": [
     {
-     "id": "cj-bus-lesson36",
-     "kind": "hw",
-     "n": "Lesson 3.6 HW",
-     "tr": "",
-     "detail": "From the Week 17 post",
-     "due": "2026-12-17",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551348/updates",
-     "src": ""
-    },
-    {
      "id": "cj-bus-lesson37",
      "kind": "hw",
      "n": "Lesson 3.7 HW",
@@ -64,20 +52,7 @@
   "ap-human-geography--jared-kyaw": {
    "title": "AP Human Geography",
    "teacher": "Jared Kyaw",
-   "items": [
-    {
-     "id": "cj-hug-eou-exam-1211",
-     "kind": "tests",
-     "n": "End of Unit 4 Exam",
-     "tr": "",
-     "detail": "Thu 12/17",
-     "due": "2026-12-17",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551531/updates",
-     "src": ""
-    }
-   ],
+   "items": [],
    "posts": [
     {
      "id": "8685430918",
@@ -96,18 +71,6 @@
    "title": "AP English Literature & Composition",
    "teacher": "Celleste Stafford",
    "items": [
-    {
-     "id": "cj-lit-data-sheet",
-     "kind": "hw",
-     "n": "Major Data Sheet, Setting and Characters",
-     "tr": "",
-     "detail": "From the Week 18 post",
-     "due": "2026-12-17",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551473/updates",
-     "src": ""
-    },
     {
      "id": "cj-lit-char-analysis",
      "kind": "hw",
@@ -139,18 +102,6 @@
    "title": "AP U.S. History",
    "teacher": "Taylor Browne",
    "items": [
-    {
-     "id": "cj-apush-reform-project",
-     "kind": "hw",
-     "n": "Antebellum Reforms Then and Now Project",
-     "tr": "",
-     "detail": "Extended to Thu",
-     "due": "2026-12-17",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551619/updates",
-     "src": ""
-    },
     {
      "id": "cj-apush-evlab-1218",
      "kind": "hw",
@@ -264,6 +215,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-17T22:01:06-05:00",
+ "updated": "2026-12-18T11:49:31-05:00",
  "owner": "aquarius4310"
 }
