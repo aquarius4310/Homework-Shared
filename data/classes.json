@@ -5,18 +5,6 @@
    "teacher": "Fatima Mrabet",
    "items": [
     {
-     "id": "cj-bus-income-stmt",
-     "kind": "hw",
-     "n": "Income Statement Practice",
-     "tr": "",
-     "detail": "From the Week 17 post",
-     "due": "2026-12-18",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551348/updates",
-     "src": ""
-    },
-    {
      "id": "sgy-8688898075",
      "kind": "hw",
      "n": "Business Startup Costs and Funding",
@@ -114,18 +102,6 @@
    "title": "AP U.S. History",
    "teacher": "Taylor Browne",
    "items": [
-    {
-     "id": "cj-apush-evlab-1218",
-     "kind": "hw",
-     "n": "Evidence Lab, Manifest Destiny",
-     "tr": "",
-     "detail": "Assigned Thu, due Fri per Week 17 post",
-     "due": "2026-12-18",
-     "dueTime": "",
-     "dueNote": "",
-     "url": "/course/8468551619/updates",
-     "src": ""
-    },
     {
      "id": "cj-apush-u5-guide",
      "kind": "hw",
@@ -252,6 +228,6 @@
    "sections": []
   }
  },
- "updated": "2026-12-18T22:06:29-05:00",
+ "updated": "2026-12-19T10:56:25-05:00",
  "owner": "aquarius4310"
 }
