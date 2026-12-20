@@ -19,13 +19,13 @@
    ],
    "posts": [
     {
-     "id": "46897298868",
-     "at": "Sun Dec 13, 2026 at 6:58 pm",
+     "id": "8682194272",
+     "at": "2026-12-13T18:58:00-05:00",
      "by": "Fatima Mrabet",
-     "text": "Week 17 December 14th CJ\nMonday: Class canceled\nTuesday: Lesson 3.5 HW due 12/16\nWednesday: Lesson 3.6 HW due 12/17\nThursday: Income Statement Practice due 12/18\nFriday: Business Startup Costs and Funding due 1/7"
+     "text": "Week 17 December 14th CJ Monday: Class canceled Tuesday: Lesson 3.5 HW due 12/16 Wednesday: Lesson 3.6 HW due 12/17 Thursday: Income Statement Practice due 12/18 Friday : Business Startup Costs and Funding due 1/7"
     }
    ],
-   "updatedAt": "2026-12-18T22:06:28-05:00",
+   "updatedAt": "2026-12-19T22:01:10-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -37,13 +37,13 @@
    "items": [],
    "posts": [
     {
-     "id": "46798235764",
-     "at": "Mon Dec 7, 2026 at 8:33 am",
+     "id": "8673728477",
+     "at": "2026-12-07T08:33:00-05:00",
      "by": "Daniel Reich",
-     "text": "CJs for Week 16 (12/7-11)\nUpcoming Assessments:\nAcc 4.G-H Tuesday 12/8\nQuiz 4.E-H Friday 12/11\nMonday 12/7 Review of Unit 4-5, Unit 4-5 MCQ Review Worksheet due Tuesday\nTuesday 12/8 Review of Unit 4-5, Acc 4.G-H\nWednesday 12/9 6.A Antiderivatives and Indefinite Integration, HW 6.A due Monday 12/14\nThursday 12/10 6.A, HW 6.A due Monday\nFriday 12/11 Quiz 4.E-H"
+     "text": "CJs for Week 16 (12/7-11) Upcoming Assessments: Acc 4.G-H Tuesday 12/8 Quiz 4.E-H Friday 12/11. Mon 12/7 Review of Unit 4-5, Unit 4-5 MCQ Review Worksheet due Tuesday. Tue 12/8 Review of Unit 4-5, Acc 4.G-H. Wed 12/9 6.A Antiderivatives and Indefinite Integration, HW 6.A due Monday 12/14. Thu 12/10 6.A, HW 6.A due Monday. Fri 12/11 Quiz 4.E-H"
     }
    ],
-   "updatedAt": "2026-12-18T22:06:28-05:00",
+   "updatedAt": "2026-12-19T22:01:10-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -55,13 +55,13 @@
    "items": [],
    "posts": [
     {
-     "id": "46933197571",
-     "at": "Tue Dec 15, 2026 at 2:30 pm",
+     "id": "8685430918",
+     "at": "2026-12-15T14:30:00-05:00",
      "by": "Jared Kyaw",
-     "text": "Monday 12.14: Unit 4.10 Notes. HW: Exit Coordinate #26. Exam: End of Unit 4 Exam (12.17)\nTuesday 12.15: FRQ Practice. HW: Study for Exam\nWednesday 12.16: Review for Exam, Jeopardy. HW: Study for Exam\nThursday 12.17: Unit 4 Exam. HW: N/A\nFriday 12.18: Extra Credit Activity. HW: Work through your reading guide if you'd like."
+     "text": "Monday 12.14 Classwork: Unit 4.10 Notes, Homework: Exit Coordinate #26, Exam: End of Unit 4 Exam (12.17). Tuesday 12.15 Classwork: FRQ Practice, Homework: Study for Exam. Wednesday 12.16 Review for Exam, Jeopardy, Homework: Study for Exam. Thursday 12.17 Unit 4 Exam."
     }
    ],
-   "updatedAt": "2026-12-18T22:06:28-05:00",
+   "updatedAt": "2026-12-19T22:01:10-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -86,13 +86,13 @@
    ],
    "posts": [
     {
-     "id": "46901356758",
-     "at": "Mon Dec 14, 2026 at 8:48 am",
+     "id": "8682711365",
+     "at": "2026-12-14T08:48:00-05:00",
      "by": "Celleste Stafford",
-     "text": "Week 18 CJ (12/14 - 12/18)\nMonday: Act 1 scenes 4 and 5. HW: Complete scenes 4 and 5 questions, Act 1 Quiz Wednesday\nTuesday: Hamlet Act 1 Sc 6. HW: Finish Act 1 questions, Act 1 Quiz TOMORROW\nWednesday: Hamlet Act 1 Quiz. HW: Major Data Sheet- Setting and Characters\nThursday: Mrs. Wade Visit. HW: Wear Holiday Pajamas tomorrow\nFriday: Character Analysis. HW: Finish character analysis"
+     "text": "Week 18 CJ (12/14 - 12/18) Monday Act 1 scenes 4 and 5 HW: Complete scenes 4 and 5 questions, Act 1 Quiz Wednesday. Tuesday Hamlet Act 1 Sc 6 HW: Finish Act 1 questions, Act 1 Quiz TOMORROW. Wednesday Hamlet Act 1 Quiz HW: Major Data Sheet- Setting and Characters. Thursday Mrs. Wade Visit HW: Wear Holiday Pajamas tomorrow. Friday Character Analysis HW: Finish character analysis"
     }
    ],
-   "updatedAt": "2026-12-18T22:06:28-05:00",
+   "updatedAt": "2026-12-19T22:01:10-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -103,11 +103,23 @@
    "teacher": "Taylor Browne",
    "items": [
     {
+     "id": "sgy-8670384428",
+     "kind": "hw",
+     "n": "Lesson Wrap Up: Jackson and Federal Power",
+     "tr": "",
+     "detail": "Discussion post, 6-8 sentences, graded as accuracy",
+     "due": "",
+     "dueTime": "",
+     "dueNote": "no due date yet",
+     "url": "/course/8468551619/materials/discussion/view/8670384428",
+     "src": ""
+    },
+    {
      "id": "cj-apush-u5-guide",
      "kind": "hw",
      "n": "Unit 5 Reading Guide",
      "tr": "",
-     "detail": "Work on it Fri per Week 17 post",
+     "detail": "Not posted on Schoology yet",
      "due": "",
      "dueTime": "",
      "dueNote": "no due date yet",
@@ -117,13 +129,13 @@
    ],
    "posts": [
     {
-     "id": "46908473296",
-     "at": "Mon Dec 14, 2026 at 12:17 pm",
+     "id": "8683399414",
+     "at": "2026-12-14T12:17:00-05:00",
      "by": "Taylor Browne",
-     "text": "Week 17: 12/14-12/18\nMonday: Unit 4 Review. HW: Study for Unit Exam. Upcoming: Unit Exam tomorrow, Then and Now Project due Wednesday\nTuesday: Unit 4 Exam. HW: Finish Then and Now Project, extended to Thursday\nWednesday: Then & Now Project Work Day. HW: Complete Then & Now Project, due tomorrow\nThursday: Manifest Destiny. HW: Complete evidence lab, due tomorrow\nFriday: Mexican American War (early release day). HW: Work on Unit 5 Reading Guide"
+     "text": "Week 17: 12/14-12/18. Mon Unit 4 Review, HW: Study for Unit Exam. Tue Unit 4 Exam, HW: Then and Now Project extended to Thursday. Wed Then and Now Project Work Day, HW: Complete Then and Now Project, due Thursday."
     }
    ],
-   "updatedAt": "2026-12-18T22:06:28-05:00",
+   "updatedAt": "2026-12-19T22:01:10-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -148,13 +160,13 @@
    ],
    "posts": [
     {
-     "id": "46909127485",
-     "at": "Mon Dec 14, 2026 at 12:34 pm",
+     "id": "8683452740",
+     "at": "2026-12-14T12:34:00-05:00",
      "by": "Kevin Gilbert",
-     "text": "CJ Week 17:\n14: Test Review\n15: TEST!\n16: Scientific Analysis using data\n17: Scientific Analysis using data\n18: Distance vs time Extra Credit"
+     "text": "CJ Week 17: 14 Test Review. 15 TEST. 16 Scientific Analysis using data. 17 Scientific Analysis using data. 18 Distance vs time, Extra Credit."
     }
    ],
-   "updatedAt": "2026-12-18T22:06:28-05:00",
+   "updatedAt": "2026-12-19T22:01:10-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
@@ -181,7 +193,7 @@
      "kind": "hw",
      "n": "StoryJumper L12-1 dialogue and recap, typing and recording",
      "tr": "",
-     "detail": "W18 post says due Jan 12, W17 post had Jan 14",
+     "detail": "W18 post says Jan 12, W17 post had Jan 14",
      "due": "2027-01-12",
      "dueTime": "",
      "dueNote": "",
@@ -201,6 +213,18 @@
      "src": ""
     },
     {
+     "id": "sgy-8656682942",
+     "kind": "hw",
+     "n": "Blooket L12-1 vocab assignment",
+     "tr": "",
+     "detail": "Blooket link in the L12 Food folder",
+     "due": "",
+     "dueTime": "",
+     "dueNote": "no due date yet",
+     "url": "/course/8468551895/materials/link/view/8656682942",
+     "src": ""
+    },
+    {
      "id": "cj-man-wordquiz-12",
      "kind": "tests",
      "n": "L12 word quiz 1 and 2",
@@ -215,19 +239,25 @@
    ],
    "posts": [
     {
-     "id": "46988052036",
-     "at": "Fri Dec 18, 2026 at 4:27 pm",
+     "id": "8690212065",
+     "at": "2026-12-18T16:27:00-05:00",
      "by": "Yalan Li",
-     "text": "M11 Weekly CJ --W 18 (After Break)\nMon-Wed: L12-1 dialogue & Recap typing & recording using story jumper due 1/12 (English translation, correct format)\nExtra credit Chinese poem project on Schoology.\nThur: Review Word quiz sheet 1&2, Practice book page 41 E & page 42 F\nFri: Word quiz 1&2 on Fri."
+     "text": "M11 Weekly CJ W 18 (After Break) Mon-Wed. L12-1 dialogue and Recap typing and recording using story jumper due 1/12 (English translation, correct format). Extra credit Chinese poem project on Schoology. Thur. Review Word quiz sheet 1 and 2, Practice book page 41 E and page 42 F. Fri. Word quiz 1 and 2 on Fri."
+    },
+    {
+     "id": "8682384305",
+     "at": "2026-12-14T01:18:00-05:00",
+     "by": "Yalan Li",
+     "text": "M11 Weekly CJ W 17 Mon. Complete and Revise the info packet page 47 Part E Recap the story, due Wed. Tues. L12 part 2 word sheet due Fri. word quiz 1 and 2 on 1/7. Typing and recording L12-1 dialogue and recap using story jumper due 1/14"
     }
    ],
-   "updatedAt": "2026-12-18T22:06:28-05:00",
+   "updatedAt": "2026-12-19T22:01:10-05:00",
    "updatedBy": "aquarius4310",
    "via": "auto",
    "aiItems": [],
    "sections": []
   }
  },
- "updated": "2026-12-19T10:56:25-05:00",
+ "updated": "2026-12-19T22:01:11-05:00",
  "owner": "aquarius4310"
 }
